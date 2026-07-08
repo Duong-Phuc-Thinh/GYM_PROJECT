@@ -1,0 +1,40 @@
+export const ROUTES = {
+  public: {
+    home: "/",
+    login: "/login",
+    register: "/register",
+  },
+  member: {
+    dashboard: "/member",
+    nutrition: "/member/nutrition",
+    shop: "/member/shop",
+    bodyProgress: "/member/body-progress",
+    cart: "/member/cart",
+    checkout: "/member/checkout",
+    orderSuccess: "/member/order-success",
+  },
+  admin: {
+    dashboard: "/admin",
+    members: "/admin/members",
+    memberPackageRegistration: "/admin/members/package-registration",
+    memberDetail: "/admin/members/:memberId",
+    memberBodyProgress: "/admin/members/:memberId/body-progress",
+    memberNutritionPlan: "/admin/members/:memberId/nutrition-plan",
+    plans: "/admin/plans",
+    trainers: "/admin/trainers",
+    trainerCreate: "/admin/trainers/new",
+    trainerDetail: "/admin/trainers/:trainerId",
+    trainerEdit: "/admin/trainers/:trainerId/edit",
+    trainerSchedule: "/admin/trainers/:trainerId/schedule",
+    classes: "/admin/classes",
+    workoutPlans: "/admin/workout-plans",
+    products: "/admin/products",
+    productCreate: "/admin/products/new",
+    productEdit: "/admin/products/:productSku/edit",
+    inventoryLog: "/admin/products/inventory-log",
+    orders: "/admin/orders",
+    reports: "/admin/reports",
+  },
+};
+
+export const NOT_FOUND_ROUTE = "*";
